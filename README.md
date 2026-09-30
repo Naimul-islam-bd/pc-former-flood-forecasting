@@ -28,24 +28,12 @@ floods, which are the ones that actually matter for warnings.
 - CAMELS-US (671 basins, daily) for the main experiments
 - CAMELSH (9008 basins, hourly) for scaling up later
 
-The actual data is not stored in this repo because it is too large. See
-04_Data for notes on where to download it.
+The data are public and will not be stored in this repository because of their size.
 
 ## Status
 
-Early stage. Right now I am setting up the baselines (EA-LSTM) before building
-the transformer. This README will change a lot as the project grows.
-
-## Repo layout
-
-- 01_Planning - planning notes
-- 02_Literature - papers and my notes on them
-- 03_Code - notebooks, scripts, source modules
-- 04_Data - data download info (raw data not committed)
-- 05_Experiments - logs and saved models (not committed)
-- 06_Writing - paper drafts, figures, references
-- 07_Journal - daily and weekly progress notes
+Planned project. This repository currently holds the project description only; code will be added as the baseline experiments (EA-LSTM on CAMELS-US) are completed, followed by the transformer and the physics layer.
 
 ## Author
 
-Naimul Islam, Water Resources Engineering undergrad, CUET.
+Naimul Islam, Civil and Water Resources Engineer (B.Sc., CUET), Bangladesh.
